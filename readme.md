@@ -1,5 +1,9 @@
 # mominas site
 
+<img width="1895" height="917" alt="image" src="https://github.com/user-attachments/assets/cd8979e1-5c53-40b7-8144-9d45c9d7870d" />
+
+## demo
+https://mommina.netlify.app
 ## how it works
 hello im momina so i made this website so u get to know about me and cuz im learing css so i though i should make a web on myself all
  about me. so in the first page u can see the text hello to mominas world and underneh u can see just
