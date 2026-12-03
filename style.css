@@ -1,38 +1,60 @@
-h1{
-color:rgb(241, 105, 150) ;
-text-align: center;
-font-size:43px;
-font-family:cursive;
-margin:30px auto;
-padding:;
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background-color: rgb(243, 178, 202);
+    font-family: cursive;
 }
-p{
-color:rgb(225, 67, 138);
-text-align: center;
-font-size:36px;
-font-family: cursive;
-margin:auto;
-width:800px;
-}
-body{
-background-color:rgb(243, 178, 202);
-border:5px thick;
-outline-width:5px;
 
+.big {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 36px 24px;
+    border-radius: 20px;
+    background-color: rgb(237, 130, 174);
+    color: white;
+    text-align: center;
 }
-.a{
-background-color: rgb(237, 174, 218);
-width:600px;
-min-height:400px;
-margin:30px;
-padding:40px;
-box-sizing: border-box;
+
+h1 {
+    margin: 0 0 12px;
+    font-size: 43px;
 }
-.chatgpt{
-background-color: rgb(243, 178, 202);
-width:70px;
-min-height:10px;
-margin:100px;
-padding: auto;
-box-sizing: content-box;
+
+.tagline {
+    margin: 0;
+    font-size: 24px;
+}
+
+.chatgpt {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 620px;
+    margin: 32px auto;
+    padding: 24px;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.45);
+    color: rgb(150, 47, 94);
+    text-align: center;
+    font-size: 22px;
+}
+
+.a {
+    display: block;
+    box-sizing: border-box;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 14px 28px;
+    border-radius: 999px;
+    background-color: rgb(207, 89, 139);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.a:hover,
+.a:focus-visible {
+    background-color: rgb(175, 62, 111);
 }
